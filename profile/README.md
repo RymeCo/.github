@@ -34,5 +34,5 @@
 </table>
 
 <p align="center">
-  <sub>&copy; 2026 RymeCo &middot; Founded by <a href="https://github.com/ractopen">Royette Andrei C. Telar</a> (<a href="https://royette.pages.dev/">royette.pages.dev</a>) &middot; <a href="mailto:ractenopen@gmail.com">ractenopen@gmail.com</a></sub>
+  <sub>&copy; 2025 RymeCo &middot; Founded by <a href="https://github.com/ractopen">Royette Andrei C. Telar</a> (<a href="https://royette.pages.dev/">royette.pages.dev</a>) &middot; <a href="mailto:ractenopen@gmail.com">ractenopen@gmail.com</a></sub>
 </p>
