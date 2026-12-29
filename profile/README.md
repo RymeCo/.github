@@ -15,11 +15,11 @@
   <tr>
     <td width="46%" valign="middle">
       <a href="https://dreamhunter.pages.dev/">
-        <img src="https://raw.githubusercontent.com/RymeCo/DreamHunter/main/docs/assets/ss1.jpg" width="100%" alt="DreamHunter Gameplay">
+        <img src="https://raw.githubusercontent.com/RymeCo/.github/main/profile/dreamhunter-ss1.jpg" width="100%" alt="DreamHunter Gameplay">
       </a>
     </td>
     <td width="54%" valign="top">
-      <img src="https://raw.githubusercontent.com/RymeCo/DreamHunter/main/docs/assets/hero_logo.png" width="52" alt="DreamHunter Emblem" align="left" hspace="0" vspace="2"/>
+      <img src="https://raw.githubusercontent.com/RymeCo/.github/main/profile/dreamhunter-logo.png" width="52" alt="DreamHunter Emblem" align="left" hspace="0" vspace="2"/>
       &nbsp;&nbsp;<strong><a href="https://github.com/RymeCo/DreamHunter">DreamHunter</a></strong><br/>
       &nbsp;&nbsp;<code>Ryme Games · Android &amp; Web</code>
       <br clear="left"/><br/>
